@@ -1,5 +1,6 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
-torch>=2.2
+# torch 2.16 removed torch.jit.load, which loads the TorchScript model: stay below it
+torch>=2.2,<2.15
 transformers>=4.40
 numpy>=1.24
 opencv-python-headless>=4.8

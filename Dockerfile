@@ -17,7 +17,7 @@ RUN useradd -m -u 1000 user
 WORKDIR /home/user/app
 
 COPY backend/requirements.txt backend/requirements.txt
-RUN pip install --index-url https://download.pytorch.org/whl/cpu torch \
+RUN pip install --index-url https://download.pytorch.org/whl/cpu "torch>=2.2,<2.15" \
  && pip install -r backend/requirements.txt
 
 USER user
